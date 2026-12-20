@@ -1,0 +1,6 @@
+bin/cluster-pack
+bin/cluster-pack-clil
+bin/cluster-pack.exe
+tests/out/
+*.o
+*.tmp

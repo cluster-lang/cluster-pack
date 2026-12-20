@@ -1,0 +1,4 @@
+# Sample Project Config
+name: cluster-pack-demo
+version: 1.0.0
+features: [dedup, lz77, crc32, fnv1a]
