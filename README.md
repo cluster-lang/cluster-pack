@@ -1,5 +1,7 @@
 # `cluster-pack` v3.0.0
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 A fast, zero-dependency, pure-Cluster **FastCDC Deduplicating, Encrypted, Multi-Snapshot Backup, Prune & Swap CLI** compiled into a single **163 KB** native binary.
 
 ---
